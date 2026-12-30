@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="ios_blue">#0A84FF</color>
+    <color name="ios_blue_soft">#2B0A84FF</color>
+    <color name="ios_indigo">#5E5CE6</color>
+    <color name="ios_green">#30D158</color>
+    <color name="ios_green_dark">#30D158</color>
+    <color name="ios_green_soft">#2830D158</color>
+    <color name="ios_orange">#FF9F0A</color>
+    <color name="ios_orange_dark">#FF9F0A</color>
+    <color name="ios_orange_soft">#28FF9F0A</color>
+    <color name="ios_red">#FF453A</color>
+    <color name="ios_pink">#FF375F</color>
+
+    <color name="surface_bg">#000000</color>
+    <color name="surface_card">#1C1C1E</color>
+    <color name="surface_elevated">#2C2C2E</color>
+    <color name="divider_color">#29FFFFFF</color>
+
+    <color name="text_primary">#FFFFFF</color>
+    <color name="text_secondary">#AEAEB2</color>
+    <color name="text_tertiary">#7C7C80</color>
+
+    <color name="preview_glass_bg">#CC24262E</color>
+    <color name="preview_glass_stroke">#4DFFFFFF</color>
+    <color name="launcher_bg">#0A84FF</color>
+</resources>

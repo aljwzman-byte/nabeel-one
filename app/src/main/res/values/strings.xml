@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">نبيل ون</string>
+    <string name="app_subtitle">إشعارات زجاجية وجزيرة تفاعلية بأسلوب الآيفون</string>
+    <string name="notification_listener_label">خدمة إشعارات نبيل ون</string>
+
+    <string name="channel_service_name">خدمة نبيل ون العائمة</string>
+    <string name="channel_service_desc">تبقي بانر الإشعارات والجزيرة التفاعلية جاهزين في الخلفية.</string>
+    <string name="channel_test_name">تنبيهات التجربة</string>
+    <string name="channel_test_desc">إشعارات تجريبية من تطبيق نبيل ون.</string>
+
+    <string name="service_notification_title">نبيل ون يعمل في الخلفية</string>
+    <string name="service_notification_text">جاهز لعرض الإشعارات بتصميم الآيفون</string>
+
+    <string name="status_active">مفعّل وجاهز لاستقبال الإشعارات</string>
+    <string name="status_needs_setup">يلزم تفعيل الصلاحيات للعمل الكامل</string>
+
+    <string name="section_permissions">الصلاحيات الأساسية</string>
+    <string name="section_test">تجربة فورية</string>
+    <string name="section_appearance">الشكل والمظهر</string>
+    <string name="section_sound">النغمة والاهتزاز</string>
+    <string name="section_behavior">الضبط المتقدم</string>
+    <string name="section_tools">إدارة الإشعارات</string>
+
+    <string name="perm_listener_title">قراءة الإشعارات</string>
+    <string name="perm_listener_desc">لاستبدال شكل إشعارات هاتفك الحقيقية</string>
+    <string name="perm_overlay_title">الظهور فوق التطبيقات</string>
+    <string name="perm_overlay_desc">لعرض البانر الزجاجي وDynamic Island</string>
+    <string name="perm_post_title">إذن الإشعارات</string>
+    <string name="perm_post_desc">مطلوب لإبقاء الخدمة مستقرة على أندرويد 13+</string>
+    <string name="perm_battery_title">تحسين البطارية (اختياري)</string>
+    <string name="perm_battery_desc">يمنع النظام من إيقاف نبيل ون بالخلفية</string>
+    <string name="perm_granted">مفعّل</string>
+    <string name="perm_enable">تفعيل</string>
+
+    <string name="test_banner">بانر زجاجي</string>
+    <string name="test_island">الجزيرة</string>
+    <string name="test_call">مكالمة</string>
+    <string name="test_media">موسيقى</string>
+
+    <string name="style_banner">بانر زجاجي</string>
+    <string name="style_island">الجزيرة</string>
+    <string name="style_both">كلاهما</string>
+
+    <string name="theme_system">تلقائي</string>
+    <string name="theme_light">فاتح</string>
+    <string name="theme_dark">داكن</string>
+
+    <string name="sound_tri_tone">ثلاثية زجاجية</string>
+    <string name="sound_note">نغمة قصيرة</string>
+    <string name="sound_aurora">شفق ناعم</string>
+    <string name="sound_bounce">نبضة سريعة</string>
+    <string name="sound_silent">صامت</string>
+    <string name="label_vibration">اهتزاز خفيف بأسلوب الآيفون</string>
+
+    <string name="label_duration">مدة عرض الإشعار</string>
+    <string name="label_top_offset">إزاحة من الأعلى (لثقب الكاميرا)</string>
+    <string name="label_opacity">شفافية الزجاج</string>
+    <string name="value_seconds">%1$d ثوانٍ</string>
+    <string name="value_dp">%1$d dp</string>
+    <string name="value_percent">%1$d%%</string>
+
+    <string name="label_island_always">إظهار الجزيرة التفاعلية دائماً</string>
+    <string name="desc_island_always">تبقى بشكل كبسولة صغيرة أنيقة أعلى الشاشة</string>
+    <string name="label_privacy">وضع الخصوصية</string>
+    <string name="desc_privacy">إخفاء محتوى الرسائل داخل البانر العائم</string>
+    <string name="label_sync_dismiss">مزامنة المسح</string>
+    <string name="desc_sync_dismiss">مسح الإشعار الأصلي عند سحب البانر للأعلى</string>
+    <string name="privacy_hidden_message">محتوى الرسالة مخفي لحماية خصوصيتك</string>
+
+    <string name="title_app_filter">تصفية التطبيقات</string>
+    <string name="desc_app_filter">اختر التطبيقات التي تعرض إشعارات نبيل ون</string>
+    <string name="search_apps_hint">ابحث عن تطبيق...</string>
+    <string name="no_apps_found">لم يتم العثور على تطبيقات مطابقة</string>
+
+    <string name="title_recent_notifications">سجل الإشعارات الأخيرة</string>
+    <string name="recent_empty_subtitle">لا توجد إشعارات مسجلة بعد</string>
+    <string name="recent_count_subtitle">تم تسجيل %1$d إشعار حديث</string>
+    <string name="recent_empty_state">ستظهر الإشعارات التي يستلمها نبيل ون هنا خلال هذه الجلسة.</string>
+    <string name="clear_all">مسح الكل</string>
+
+    <string name="preview_island_label">نبيل ون</string>
+    <string name="preview_banner_app">الرسائل</string>
+    <string name="preview_banner_time">الآن</string>
+    <string name="preview_banner_title">أحمد محمد</string>
+    <string name="preview_banner_body">أهلاً بك في نبيل ون! هكذا ستظهر إشعاراتك الحقيقية بتصميم الزجاج الشفاف.</string>
+
+    <string name="action_reply">رد</string>
+    <string name="action_dismiss">تجاهل</string>
+    <string name="hint_reply">اكتب ردك هنا...</string>
+    <string name="reply_sent_toast">تم إرسال الرد بنجاح</string>
+    <string name="reply_failed_toast">تعذر إرسال الرد</string>
+
+    <string name="toast_grant_overlay_first">يرجى تفعيل صلاحية الظهور فوق التطبيقات أولاً</string>
+    <string name="toast_grant_overlay_preview">فعّل صلاحية الظهور فوق التطبيقات لتجربة الإشعار العائم</string>
+    <string name="footer_note">يعمل نبيل ون محلياً بالكامل على جهازك ولا يرفع أي إشعارات أو بيانات إلى الإنترنت.</string>
+</resources>
