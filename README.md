@@ -3,8 +3,9 @@
 تطبيق أندرويد أصلي وخفيف جداً (**Kotlin / Pure Android SDK — ~75 KB فقط!**) يعرض إشعارات هاتفك الحقيقية بتصميم مستوحى من الآيفون (**iOS**)، مع دعم البانر الزجاجي الشفاف (**Glassmorphism**)، والجزيرة التفاعلية (**Dynamic Island**)، ونغمات إشعارات مصنّعة برمجياً، والوضع الداكن والفاتح.
 
 ## التحميل والتثبيت المباشر (Android APK)
-نزّل أحدث إصدار مباشرة من صفحة الإصدارات:
-- [تحميل `Nabeel-One.apk` (الإصدار `v1.1.0` — `75 KB`)](https://github.com/aljwzman-byte/nabeel-one/releases/download/v1.1.0/Nabeel-One.apk)
+نزّل التطبيق مباشرةً على هاتفك الأندرويد:
+- [تحميل `Nabeel-One.apk` (الإصدار `v1.1.0` — `75 KB`)](https://github.com/aljwzman-byte/nabeel-one/raw/main/releases/Nabeel-One.apk)
+- [تحميل السورس كود `Nabeel-One-source.zip` (`53 KB`)](https://github.com/aljwzman-byte/nabeel-one/raw/main/releases/Nabeel-One-source.zip)
 - [صفحة الإصدار `v1.1.0`](https://github.com/aljwzman-byte/nabeel-one/releases/tag/v1.1.0)
 
 ## الميزات الرئيسية
